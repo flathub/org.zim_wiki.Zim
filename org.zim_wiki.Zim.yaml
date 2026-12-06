@@ -37,8 +37,8 @@ modules:
     sources:
       - type: archive
         url: >-
-          https://gitlab.com/graphviz/graphviz/-/archive/16.1.0/graphviz-16.1.0.tar.bz2
-        sha256: f6ae3cafc0c4778bb1eaf6f1ee7cd0410208089b239099186f87cf04f60cc5d4
+          https://gitlab.com/graphviz/graphviz/-/archive/16.1.3/graphviz-16.1.3.tar.bz2
+        sha256: bf89c809b144a35ef4241ed4ed9e97104d3e116fedc92c0e52319b2abfde1a24
         x-checker-data:
           type: anitya
           project-id: 1249
